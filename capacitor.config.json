@@ -1,0 +1,10 @@
+{
+  "appId": "com.papilotasks.app",
+  "appName": "TrackIt",
+  "webDir": "www",
+  "server": {
+    "url": "https://task-and-media-track-nxn0.bolt.host/",
+    "cleartext": true
+  }
+}
+
